@@ -1,0 +1,74 @@
+.box{
+    width: 100%;
+    height: 650px;
+    background-color: aqua;
+    animation-name: movet;
+    animation-duration: 2500ms;
+    animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    animation-iteration-count: infinite;
+    animation-duration: 5s;
+    padding: 20px 20px 20px 20px;
+}
+.elem{
+    width: 100px;
+    height: 100px;
+    background-color: rgba(0, 0, 0, 0.473);
+    position: relative;
+    animation-name: movebox;
+    animation-duration: 3500ms;
+    animation-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    padding: 2px 2px 2px 2px;
+}
+.img{
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    bottom: 2px;
+    right: 2px;
+    width: 100%;
+    height: 100%;
+    border-radius: 25%;
+}
+@keyframes movebox{
+    0%{
+        background-color: aqua;
+        transform: scaleX(1.5);
+    }
+    50%{
+        background-color: rgb(209, 241, 62);
+        transform: translateX(700px) rotate(88deg);
+        border-radius: 20px;
+        background-color: blue;
+    }
+    75%{
+        transform: translate(700px, 750px) scale(0.3);
+        background-color: rgba(0, 0, 255, 0.507);
+    }
+    87%{
+        transform: skew(45deg , 150deg) translate(100px,120px);
+        background-color: rgba(209, 162, 101, 0.726);
+    }
+    100%{
+        background-color: crimson;
+        transform: translate(110px,300px) rotate(176deg) scale(2);
+        border-radius: 50%;
+    }
+}
+@keyframes movet{
+    0%{
+        background-color: blueviolet;
+        outline: 7px solid red;
+    }
+    50%{
+        background-color: rgb(109, 47, 106);
+        border-radius: 10%;
+        outline: 10px dotted rgba(255, 0, 0, 0.808)d;
+    }
+    100%{
+        background-color: rgba(184, 68, 184, 0.26);
+        border-radius: 5%;
+        outline: 7px double rgba(255, 0, 0, 0.644);
+    }
+}
